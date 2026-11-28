@@ -2,8 +2,8 @@
   "id": "skytide_meme_search",
   "name": "表情包联网搜索",
   "author": "yutan123",
-  "description": "从表情站搜索并发送表情包图片，免费免密钥搜索",
+  "description": "从表情站搜索并发送表情包图片，支持 /meme 命令、动图筛选和一次调用直接发送",
   "repository": "https://github.com/qq3438802170-gif/skytide_meme_search",
-  "version": "1.0.2",
-  "changelog": "优化了已知问题"
+  "version": "1.1.0",
+  "changelog": "一次调用直接发送、20秒超时与失败回退、/meme 命令、避免连发同一张、广告图与重复结果过滤、同义词扩展、解析兜底与状态字段"
 }
